@@ -1,2 +1,42 @@
-# Proxmox_Homelab
-Hardened Proxmox VE server on a repurposed Dell Vostro, hosting isolated security labs
+# Proxmox Home Lab
+
+> Status: in progress
+
+A self-hosted Proxmox VE server on a repurposed Dell Vostro 5490, hardened and
+segmented to host my security labs 
+[Home SIEM Lab](#)
+[OT/ICS Lab](#)
+(Links added as each is completed)
+
+
+## Goal
+Turn a spare laptop into a reliable, secure virtualisation server that runs
+isolated attack-and-defence labs, managed entirely from my main laptop.
+
+## Planned scope
+- Hardware prep, BIOS configuration and Proxmox install - Incomplete
+- Run headless as a server (lid, monitoring, power-cut protection) - Incomplete
+- Host hardening (2FA, key-only SSH, no exposed ports) - Incomplete
+- Isolated lab networks and standard VM settings - Incomplete
+- Lab management script for switching between labs - Incomplete
+- Secure remote access - Incomplete
+
+## Hardware
+| Component | Spec |
+| --- | --- |
+| Laptop | Dell Vostro 5490 |
+| CPU | Intel Core i7-10510U (4 cores / 8 threads) |
+| RAM | 16 GB |
+| Storage | 512 GB NVMe SSD |
+
+## Tools
+Proxmox VE 9, Debian Linux, Bash, systemd, cron
+
+## Documentation
+1. Hardware and installation
+2. Running a laptop as a server
+3. Host hardening
+4. Lab networks and VM standards
+5. Lab management
+6. Remote access
+(Links added as each is written)
