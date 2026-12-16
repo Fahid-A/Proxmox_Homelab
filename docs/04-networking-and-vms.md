@@ -56,4 +56,11 @@ efficient, and snapshots let me reset a broken or compromised VM in seconds.
 <br>
 
 ## Problems and fixes
-None so far.
+### Problem 1: Ubuntu ISO downloaded as a web page
+**What happened:** The Ubuntu Server "ISO" in Proxmox was only 77 KiB.
+**Cause:** I'd copied the link to Ubuntu's download page, not the ISO file itself,
+so Proxmox saved the HTML page.
+**Fix:** Removed it and downloaded again using the direct link from
+releases.ubuntu.com, then confirmed the size (3.8 GiB) and MIME type
+(`application/x-iso9660-image`) before downloading.
+**Learned:** Check a download's size and type, not just its name.
