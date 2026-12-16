@@ -15,9 +15,9 @@ isolated attack-and-defence labs, managed entirely from my main laptop.
 
 ## Planned scope
 - [X] Complete -  Hardware prep, BIOS configuration and Proxmox install
-- [X] Incomplete - Run headless as a server (lid, monitoring, power-cut protection)
-- [X] Incomplete - Host hardening (2FA, key-only SSH, no exposed ports)
-- [ ] Incomplete - Isolated lab networks and standard VM settings
+- [X] Complete - Run headless as a server (lid, monitoring, power-cut protection)
+- [X] Complete - Host hardening (2FA, key-only SSH, no exposed ports)
+- [X] Complete - Isolated lab networks and standard VM settings
 - [ ] Incomplete - Lab management script for switching between labs
 - [ ] Incomplete - Secure remote access
 
@@ -33,11 +33,11 @@ isolated attack-and-defence labs, managed entirely from my main laptop.
 Proxmox VE 9, Debian Linux, Bash, systemd, cron
 
 ## Documentation
-1. [Hardware and installation](docs/01-hardware-and-install.md)
-2. [Running a laptop as a server](docs/02-server-config.md)
-3. [Host hardening](docs/03-hardening.md)
-4. Lab networks and VM standards
-5. Lab management
-6. Remote access
+1. [Hardware and Installation](docs/01-hardware-and-install.md)
+2. [Running a Laptop as a Server](docs/02-server-config.md)
+3. [Host Hardening](docs/03-hardening.md)
+4. [Lab Networks and VM Standards](docs/04-networking-and-vms.md)
+5. Lab Management
+6. Remote Access
 
 *Links are added as each section is written.*
