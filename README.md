@@ -18,8 +18,8 @@ isolated attack-and-defence labs, managed entirely from my main laptop.
 - [X] Complete - Run headless as a server (lid, monitoring, power-cut protection)
 - [X] Complete - Host hardening (2FA, key-only SSH, no exposed ports)
 - [X] Complete - Isolated lab networks and standard VM settings
-- [ ] Incomplete - Lab management script for switching between labs
-- [ ] Incomplete - Secure remote access
+- [X] Complete - Lab management script for switching between labs
+- [X] Complete - Secure remote access
 
 ## Hardware
 | Component | Spec |
@@ -38,6 +38,6 @@ Proxmox VE 9, Debian Linux, Bash, systemd, cron
 3. [Host Hardening](docs/03-hardening.md)
 4. [Lab Networks and VM Standards](docs/04-networking-and-vms.md)
 5. [Lab management](docs/05-lab-management.md)
-6. Remote Access
+6. [Remote access](docs/06-remote-access.md)
 
 *Links are added as each section is written.*
