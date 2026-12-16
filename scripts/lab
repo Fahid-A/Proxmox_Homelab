@@ -1,0 +1,26 @@
+#!/bin/bash
+# Usage: lab start|stop|status siem|ot|otwazuh
+SIEM="101 102 103 104"        # wazuh, ubuntu-victim, win-victim, kali-siem
+OT="201 202 203 204"          # firewall, openplc, hmi, kali-ot
+OTWAZUH="101 201 202 203 204" # wazuh + the OT lab (stretch goal)
+
+case "$2" in
+  siem)    IDS=$SIEM ;;
+  ot)      IDS=$OT ;;
+  otwazuh) IDS=$OTWAZUH ;;
+  *) echo "Usage: lab start|stop|status siem|ot|otwazuh"; exit 1 ;;
+esac
+
+case "$1" in
+  start)
+    for id in $IDS; do
+      echo "Starting $id..."; qm start $id; sleep 20
+    done ;;
+  stop)
+    for id in $(echo $IDS | tr ' ' '\n' | tac); do
+      echo "Shutting down $id..."; qm shutdown $id --timeout 120 || qm stop $id
+    done ;;
+  status)
+    for id in $IDS; do echo "$id: $(qm status $id 2>/dev/null || echo 'not created yet')"; done ;;
+  *) echo "Usage: lab start|stop|status siem|ot|otwazuh"; exit 1 ;;
+esac

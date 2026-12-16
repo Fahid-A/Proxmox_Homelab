@@ -37,7 +37,7 @@ Proxmox VE 9, Debian Linux, Bash, systemd, cron
 2. [Running a Laptop as a Server](docs/02-server-config.md)
 3. [Host Hardening](docs/03-hardening.md)
 4. [Lab Networks and VM Standards](docs/04-networking-and-vms.md)
-5. Lab Management
+5. [Lab management](docs/05-lab-management.md)
 6. Remote Access
 
 *Links are added as each section is written.*
