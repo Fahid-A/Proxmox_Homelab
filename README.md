@@ -58,11 +58,3 @@ scripts/   battery-guard.sh and the lab management script
 
 ## Tools
 Proxmox VE, Debian Linux, Bash, systemd, cron, OpenSSH, Tailscale, draw.io
-
-## Documentation Links
-1. [Hardware and Installation](docs/01-hardware-and-install.md)
-2. [Running a Laptop as a Server](docs/02-server-config.md)
-3. [Host Hardening](docs/03-hardening.md)
-4. [Lab Networks and VM Standards](docs/04-networking-and-vms.md)
-5. [Lab management](docs/05-lab-management.md)
-6. [Remote access](docs/06-remote-access.md)
